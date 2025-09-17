@@ -1,3 +1,5 @@
+![](banner.jpg)
+
 # 💫 About Me:
 🐍 Learning & building with Python & Django<br>🌍 Creating community-driven web apps<br>📚 Always curious about AI & new tech<br>
 
